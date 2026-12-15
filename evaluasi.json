@@ -1,0 +1,147 @@
+{
+  "kelas": [
+    "Busuk",
+    "Matang",
+    "Mentah",
+    "Setengah Matang"
+  ],
+  "model_terbaik": "SVM",
+  "jumlah_data": {
+    "latih": 1116,
+    "uji": 279
+  },
+  "distribusi": {
+    "Busuk": 43,
+    "Matang": 536,
+    "Mentah": 378,
+    "Setengah Matang": 438
+  },
+  "model": {
+    "KNN": {
+      "akurasi_cv": 0.7831478219090326,
+      "akurasi_uji": 0.8315412186379928,
+      "parameter": "{'m__metric': 'manhattan', 'm__n_neighbors': 9, 'm__weights': 'distance'}",
+      "confusion_matrix": [
+        [
+          1,
+          4,
+          0,
+          4
+        ],
+        [
+          0,
+          92,
+          3,
+          12
+        ],
+        [
+          0,
+          0,
+          65,
+          10
+        ],
+        [
+          0,
+          10,
+          4,
+          74
+        ]
+      ],
+      "report": {
+        "Busuk": {
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1-score": 0.19999999999999998,
+          "support": 9
+        },
+        "Matang": {
+          "precision": 0.8679245283018868,
+          "recall": 0.8598130841121495,
+          "f1-score": 0.863849765258216,
+          "support": 107
+        },
+        "Mentah": {
+          "precision": 0.9027777777777778,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8843537414965987,
+          "support": 75
+        },
+        "Setengah Matang": {
+          "precision": 0.74,
+          "recall": 0.8409090909090909,
+          "f1-score": 0.7872340425531915,
+          "support": 88
+        },
+        "macro avg": {
+          "precision": 0.8776755765199162,
+          "recall": 0.6696249881997546,
+          "f1-score": 0.6838593873270016,
+          "support": 279
+        }
+      }
+    },
+    "SVM": {
+      "akurasi_cv": 0.8333520179372197,
+      "akurasi_uji": 0.8637992831541219,
+      "parameter": "{'m__C': 10, 'm__gamma': 'scale', 'm__kernel': 'rbf'}",
+      "confusion_matrix": [
+        [
+          3,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          95,
+          1,
+          9
+        ],
+        [
+          1,
+          1,
+          69,
+          4
+        ],
+        [
+          1,
+          9,
+          4,
+          74
+        ]
+      ],
+      "report": {
+        "Busuk": {
+          "precision": 0.42857142857142855,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.375,
+          "support": 9
+        },
+        "Matang": {
+          "precision": 0.8796296296296297,
+          "recall": 0.8878504672897196,
+          "f1-score": 0.883720930232558,
+          "support": 107
+        },
+        "Mentah": {
+          "precision": 0.92,
+          "recall": 0.92,
+          "f1-score": 0.92,
+          "support": 75
+        },
+        "Setengah Matang": {
+          "precision": 0.8314606741573034,
+          "recall": 0.8409090909090909,
+          "f1-score": 0.8361581920903954,
+          "support": 88
+        },
+        "macro avg": {
+          "precision": 0.7649154330895904,
+          "recall": 0.745523222883036,
+          "f1-score": 0.7537197805807383,
+          "support": 279
+        }
+      }
+    }
+  }
+}
